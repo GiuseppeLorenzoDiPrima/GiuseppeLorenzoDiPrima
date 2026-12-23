@@ -153,7 +153,8 @@ I am open to collaborations in AI research specially those with applications in 
 - 💼 LinkedIn: [Giuseppe Lorenzo Di Prima](https://www.linkedin.com/in/giuseppe-lorenzo-di-prima-8a7470277/)  
 - 📸 Instagram: [giuse_diprima](https://www.instagram.com/giuse_diprima/)  
 - 📘 Facebook: [Giuseppe Lorenzo Di Prima](https://www.facebook.com/peeeeppee/)  
-- 🤗 Hugging Face: [GiuseppeLorenzoDiPrima](https://huggingface.co/Giuse2002)  
+- 🤗 Hugging Face: [GiuseppeLorenzoDiPrima](https://huggingface.co/Giuse2002)
+- 🔭 Google Scholar: [Giuseppe Lorenzo Di Prima](https://scholar.google.com/citations?user=EQWXb6oAAAAJ)
 - 📊 Kaggle: [giuseppediprima](https://www.kaggle.com/giuseppediprima)  
 
 ---
